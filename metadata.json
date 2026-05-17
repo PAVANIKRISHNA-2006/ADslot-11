@@ -1,0 +1,8 @@
+{
+  "name": "AdSlot - Digital Billboard Booking",
+  "description": "Book digital screen slots across Hyderabad with real-time impression estimates and creative studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
